@@ -1,0 +1,21 @@
+platform,context,mentioned,inferred,evidence
+Facebook,work,1,0,"“People use Facebook at work and at home, on mobile and desktop.”"
+Facebook,home,1,0,"“People use Facebook at work and at home, on mobile and desktop.”"
+Facebook,mobile,1,0,"“People use Facebook at work and at home, on mobile and desktop.”"
+Facebook,desktop,1,0,"“People use Facebook at work and at home, on mobile and desktop.”"
+Twitter,work,1,0,“Twitter is used at work and at home …”
+Twitter,home,1,0,“Twitter is used at work and at home …”
+Twitter,mobile,0,0,Not specified in the infographic text.
+Twitter,desktop,0,0,Not specified in the infographic text.
+LinkedIn,work,1,0,“LinkedIn is for professionals … during working hours.”
+LinkedIn,home,0,0,Not specified in the infographic text.
+LinkedIn,mobile,0,0,Not specified in the infographic text.
+LinkedIn,desktop,0,0,Not specified in the infographic text.
+Pinterest,home,1,1,“Pinterest … most active in the evening.”
+Pinterest,work,0,0,Not specified in the infographic text.
+Pinterest,mobile,0,0,Not specified in the infographic text.
+Pinterest,desktop,0,0,Not specified in the infographic text.
+Instagram,mobile,1,0,“Instagram is meant for use on mobile devices …”
+Instagram,work,0,0,Not specified in the infographic text.
+Instagram,home,0,0,Not specified in the infographic text.
+Instagram,desktop,0,0,Not specified in the infographic text.

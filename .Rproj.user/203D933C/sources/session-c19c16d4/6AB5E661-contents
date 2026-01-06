@@ -1,0 +1,37 @@
+library(ggplot2)
+
+# Transformer en format long pour afficher en "tableau" ggplot
+insta_long <- insta_table %>%
+  pivot_longer(cols = c(matin, apres_midi),
+               names_to = "periode",
+               values_to = "horaires") %>%
+  mutate(
+    periode = recode(periode,
+                     matin = "Quand publier sur Instagram le matin ?",
+                     apres_midi = "Quand publier sur Instagram l'après-midi ?"),
+    day = factor(day, levels = c("Lundi","Mardi","Mercredi","Jeudi","Vendredi","Samedi","Dimanche"))
+  )
+
+# Plot style "table"
+p_table <- ggplot(insta_long, aes(x = periode, y = day)) +
+  geom_tile(color = "white", linewidth = 0.4) +
+  geom_text(aes(label = horaires), size = 4, hjust = 0.5) +
+  scale_x_discrete(position = "top") +
+  labs(x = NULL, y = NULL, title = "Meilleurs horaires — Instagram (benchmark)") +
+  theme_void(base_size = 12) +
+  theme(
+    plot.title = element_text(face = "bold", hjust = 0.5),
+    axis.text.x = element_text(face = "bold", size = 12),
+    axis.text.y = element_text(face = "bold", size = 12),
+    panel.background = element_rect(fill = "#0b1220", color = NA),
+    plot.background  = element_rect(fill = "#0b1220", color = NA),
+    legend.position = "none",
+    plot.margin = margin(20, 20, 20, 20)
+  )
+
+# Afficher
+p_table
+
+# Export PNG
+dir.create("figures", showWarnings = FALSE)
+ggsave("figures/instagram_best_hours_table.png", p_table, width = 12, height = 6, dpi = 300)

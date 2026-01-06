@@ -1,0 +1,46 @@
+platform,day,start_time,end_time,window_label,window_type,source,note
+Facebook,Sat,12:00,13:00,12:00–13:00 (Sat),recommended,Infographie (captures) fournie par l’utilisateur,
+Facebook,Sun,12:00,13:00,12:00–13:00 (Sun),recommended,Infographie (captures) fournie par l’utilisateur,
+Facebook,Wed,15:00,16:00,15:00–16:00 (Wed),recommended,Infographie (captures) fournie par l’utilisateur,
+Facebook,Thu,13:00,16:00,13:00–16:00 (Thu),recommended,Infographie (captures) fournie par l’utilisateur,
+Facebook,Fri,13:00,16:00,13:00–16:00 (Fri),recommended,Infographie (captures) fournie par l’utilisateur,
+Twitter,Mon,12:00,15:00,12:00–15:00 (Mon–Fri),recommended,Infographie (captures) fournie par l’utilisateur,
+Twitter,Tue,12:00,15:00,12:00–15:00 (Mon–Fri),recommended,Infographie (captures) fournie par l’utilisateur,
+Twitter,Wed,12:00,15:00,12:00–15:00 (Mon–Fri),recommended,Infographie (captures) fournie par l’utilisateur,
+Twitter,Thu,12:00,15:00,12:00–15:00 (Mon–Fri),recommended,Infographie (captures) fournie par l’utilisateur,
+Twitter,Fri,12:00,15:00,12:00–15:00 (Mon–Fri),recommended,Infographie (captures) fournie par l’utilisateur,
+Twitter,Wed,17:00,18:00,17:00–18:00 (Wed),recommended,Infographie (captures) fournie par l’utilisateur,
+LinkedIn,Tue,07:30,08:30,07:30–08:30 (Tue–Thu),recommended,Infographie (captures) fournie par l’utilisateur,
+LinkedIn,Tue,12:00,13:00,12:00–13:00 (Tue–Thu),recommended,Infographie (captures) fournie par l’utilisateur,Assumption: '12:00 p.m.' interpreted as a 1-hour window 12:00–13:00 for visualization.
+LinkedIn,Tue,17:00,18:00,17:00–18:00 (Tue–Thu),recommended,Infographie (captures) fournie par l’utilisateur,
+LinkedIn,Wed,07:30,08:30,07:30–08:30 (Tue–Thu),recommended,Infographie (captures) fournie par l’utilisateur,
+LinkedIn,Wed,12:00,13:00,12:00–13:00 (Tue–Thu),recommended,Infographie (captures) fournie par l’utilisateur,Assumption: '12:00 p.m.' interpreted as a 1-hour window 12:00–13:00 for visualization.
+LinkedIn,Wed,17:00,18:00,17:00–18:00 (Tue–Thu),recommended,Infographie (captures) fournie par l’utilisateur,
+LinkedIn,Thu,07:30,08:30,07:30–08:30 (Tue–Thu),recommended,Infographie (captures) fournie par l’utilisateur,
+LinkedIn,Thu,12:00,13:00,12:00–13:00 (Tue–Thu),recommended,Infographie (captures) fournie par l’utilisateur,Assumption: '12:00 p.m.' interpreted as a 1-hour window 12:00–13:00 for visualization.
+LinkedIn,Thu,17:00,18:00,17:00–18:00 (Tue–Thu),recommended,Infographie (captures) fournie par l’utilisateur,
+LinkedIn,Tue,10:00,11:00,10:00–11:00 (Tue),recommended,Infographie (captures) fournie par l’utilisateur,
+Pinterest,Sun,02:00,04:00,02:00–04:00 (daily),recommended,Infographie (captures) fournie par l’utilisateur,
+Pinterest,Sun,20:00,23:59,Evening hours (daily),recommended,Infographie (captures) fournie par l’utilisateur,Assumption: 'evening hours' operationalized as 20:00–23:59 to match the schedule style.
+Pinterest,Mon,02:00,04:00,02:00–04:00 (daily),recommended,Infographie (captures) fournie par l’utilisateur,
+Pinterest,Mon,20:00,23:59,Evening hours (daily),recommended,Infographie (captures) fournie par l’utilisateur,Assumption: 'evening hours' operationalized as 20:00–23:59 to match the schedule style.
+Pinterest,Tue,02:00,04:00,02:00–04:00 (daily),recommended,Infographie (captures) fournie par l’utilisateur,
+Pinterest,Tue,20:00,23:59,Evening hours (daily),recommended,Infographie (captures) fournie par l’utilisateur,Assumption: 'evening hours' operationalized as 20:00–23:59 to match the schedule style.
+Pinterest,Wed,02:00,04:00,02:00–04:00 (daily),recommended,Infographie (captures) fournie par l’utilisateur,
+Pinterest,Wed,20:00,23:59,Evening hours (daily),recommended,Infographie (captures) fournie par l’utilisateur,Assumption: 'evening hours' operationalized as 20:00–23:59 to match the schedule style.
+Pinterest,Thu,02:00,04:00,02:00–04:00 (daily),recommended,Infographie (captures) fournie par l’utilisateur,
+Pinterest,Thu,20:00,23:59,Evening hours (daily),recommended,Infographie (captures) fournie par l’utilisateur,Assumption: 'evening hours' operationalized as 20:00–23:59 to match the schedule style.
+Pinterest,Fri,02:00,04:00,02:00–04:00 (daily),recommended,Infographie (captures) fournie par l’utilisateur,
+Pinterest,Fri,20:00,23:59,Evening hours (daily),recommended,Infographie (captures) fournie par l’utilisateur,Assumption: 'evening hours' operationalized as 20:00–23:59 to match the schedule style.
+Pinterest,Sat,02:00,04:00,02:00–04:00 (daily),recommended,Infographie (captures) fournie par l’utilisateur,
+Pinterest,Sat,20:00,23:59,Evening hours (daily),recommended,Infographie (captures) fournie par l’utilisateur,Assumption: 'evening hours' operationalized as 20:00–23:59 to match the schedule style.
+Pinterest,Fri,17:00,18:00,17:00–18:00 (Fri),special,Infographie (captures) fournie par l’utilisateur,
+Pinterest,Sat,20:00,23:00,20:00–23:00 (Sat),special,Infographie (captures) fournie par l’utilisateur,
+Instagram,Mon,00:00,15:00,Anytime except 15:00–16:00,recommended,Infographie (captures) fournie par l’utilisateur,"Derived from 'Anytime Mon–Thu, except 15:00–16:00'."
+Instagram,Mon,16:00,23:59,Anytime except 15:00–16:00,recommended,Infographie (captures) fournie par l’utilisateur,"Derived from 'Anytime Mon–Thu, except 15:00–16:00'."
+Instagram,Tue,00:00,15:00,Anytime except 15:00–16:00,recommended,Infographie (captures) fournie par l’utilisateur,"Derived from 'Anytime Mon–Thu, except 15:00–16:00'."
+Instagram,Tue,16:00,23:59,Anytime except 15:00–16:00,recommended,Infographie (captures) fournie par l’utilisateur,"Derived from 'Anytime Mon–Thu, except 15:00–16:00'."
+Instagram,Wed,00:00,15:00,Anytime except 15:00–16:00,recommended,Infographie (captures) fournie par l’utilisateur,"Derived from 'Anytime Mon–Thu, except 15:00–16:00'."
+Instagram,Wed,16:00,23:59,Anytime except 15:00–16:00,recommended,Infographie (captures) fournie par l’utilisateur,"Derived from 'Anytime Mon–Thu, except 15:00–16:00'."
+Instagram,Thu,00:00,15:00,Anytime except 15:00–16:00,recommended,Infographie (captures) fournie par l’utilisateur,"Derived from 'Anytime Mon–Thu, except 15:00–16:00'."
+Instagram,Thu,16:00,23:59,Anytime except 15:00–16:00,recommended,Infographie (captures) fournie par l’utilisateur,"Derived from 'Anytime Mon–Thu, except 15:00–16:00'."

@@ -1,0 +1,35 @@
+rule_id,rule_type,day,content_type,audience,window_start_hour,window_end_hour,label,rationale,source_note,assumption_note
+1,global,Weekdays (Mon–Fri),post,all,7,9,Pic matin,Pics d'engagement observés en semaine le matin.,Benchmarks fournis par l’utilisateur (moyennes secteur).,
+2,global,Weekdays (Mon–Fri),post,all,10,14,Pic milieu de journée,Pics d'engagement observés en semaine en fin de matinée / début d'après-midi.,Benchmarks fournis par l’utilisateur (moyennes secteur).,
+3,global,Weekdays (Mon–Fri),post,all,17,21,Pic soir,Pics d'engagement observés en semaine en fin de journée / soirée.,Benchmarks fournis par l’utilisateur (moyennes secteur).,
+4,content_type,All days,reel,all,8,12,Reels — matin,Créneaux recommandés pour maximiser la portée des Reels.,Benchmarks fournis par l’utilisateur (moyennes secteur).,
+5,content_type,All days,reel,all,14,16,Reels — après-midi,Créneaux recommandés pour maximiser la portée des Reels.,Benchmarks fournis par l’utilisateur (moyennes secteur).,
+6,content_type,All days,reel,all,18,21,Reels — soir,Créneaux recommandés pour maximiser la portée des Reels.,Benchmarks fournis par l’utilisateur (moyennes secteur).,
+7,content_type,All days,story,all,18,21,Stories — soir,Créneaux du soir associés au taux d'engagement le plus élevé pour les stories.,Benchmarks fournis par l’utilisateur (moyennes secteur).,
+8,content_type,Weekdays (Mon–Fri),story,B2B,11,13,Stories — B2B pause déjeuner,"Pour les marques B2B, la pause déjeuner peut mieux performer.",Benchmarks fournis par l’utilisateur (moyennes secteur).,
+9,day_specific,Mon,post,all,7,7,Matin (7h),Créneau recommandé (matin).,Tableau (capture) fourni par l’utilisateur.,
+10,day_specific,Mon,post,all,11,14,Matin (11–14h),Créneau recommandé (matin).,Tableau (capture) fourni par l’utilisateur.,
+11,day_specific,Mon,post,all,16,16,Après-midi (16h),Créneau recommandé (après-midi/soir).,Tableau (capture) fourni par l’utilisateur.,
+12,day_specific,Mon,post,all,20,20,Après-midi (20h),Créneau recommandé (après-midi/soir).,Tableau (capture) fourni par l’utilisateur.,
+13,day_specific,Tue,post,all,7,7,Matin (7h),Créneau recommandé (matin).,Tableau (capture) fourni par l’utilisateur.,La capture affiche « 6h » en colonne après-midi ; interprété comme « 18h » (probable omission du 1).
+14,day_specific,Tue,post,all,10,16,Matin (10–16h),Créneau recommandé (matin).,Tableau (capture) fourni par l’utilisateur.,La capture affiche « 6h » en colonne après-midi ; interprété comme « 18h » (probable omission du 1).
+15,day_specific,Tue,post,all,18,18,Après-midi (18h),Créneau recommandé (après-midi/soir).,Tableau (capture) fourni par l’utilisateur.,La capture affiche « 6h » en colonne après-midi ; interprété comme « 18h » (probable omission du 1).
+16,day_specific,Wed,post,all,7,8,Matin (7–8h),Créneau recommandé (matin).,Tableau (capture) fourni par l’utilisateur.,La capture affiche « 6h » en colonne après-midi ; interprété comme « 18h » (probable omission du 1).
+17,day_specific,Wed,post,all,9,16,Matin (9–16h),Créneau recommandé (matin).,Tableau (capture) fourni par l’utilisateur.,La capture affiche « 6h » en colonne après-midi ; interprété comme « 18h » (probable omission du 1).
+18,day_specific,Wed,post,all,18,18,Après-midi (18h),Créneau recommandé (après-midi/soir).,Tableau (capture) fourni par l’utilisateur.,La capture affiche « 6h » en colonne après-midi ; interprété comme « 18h » (probable omission du 1).
+19,day_specific,Thu,post,all,7,13,Matin (7–13h),Créneau recommandé (matin).,Tableau (capture) fourni par l’utilisateur.,
+20,day_specific,Thu,post,all,14,16,Après-midi (14–16h),Créneau recommandé (après-midi).,Tableau (capture) fourni par l’utilisateur.,
+21,day_specific,Thu,post,all,20,20,Après-midi (20h),Créneau recommandé (soir).,Tableau (capture) fourni par l’utilisateur.,
+22,day_specific,Fri,post,all,7,8,Matin (7–8h),Créneau recommandé (matin).,Tableau (capture) fourni par l’utilisateur.,
+23,day_specific,Fri,post,all,11,11,Matin (11h),Créneau recommandé (matin).,Tableau (capture) fourni par l’utilisateur.,
+24,day_specific,Fri,post,all,14,14,Après-midi (14h),Créneau recommandé (après-midi).,Tableau (capture) fourni par l’utilisateur.,
+25,day_specific,Fri,post,all,16,16,Après-midi (16h),Créneau recommandé (après-midi).,Tableau (capture) fourni par l’utilisateur.,
+26,day_specific,Fri,post,all,20,21,Soir (20–21h),Créneau recommandé (soir).,Tableau (capture) fourni par l’utilisateur.,
+27,day_specific,Sat,post,all,4,4,Matin (4h),Créneau recommandé (matin tôt).,Tableau (capture) fourni par l’utilisateur.,
+28,day_specific,Sat,post,all,7,7,Matin (7h),Créneau recommandé (matin).,Tableau (capture) fourni par l’utilisateur.,
+29,day_specific,Sat,post,all,9,15,Matin (9–15h),Créneau recommandé (matin/mi-journée).,Tableau (capture) fourni par l’utilisateur.,
+30,day_specific,Sat,post,all,16,20,Après-midi (16–20h),Créneau recommandé (après-midi/soir).,Tableau (capture) fourni par l’utilisateur.,
+31,day_specific,Sun,post,all,4,5,Matin (4–5h),Créneau recommandé (matin tôt).,Tableau (capture) fourni par l’utilisateur.,
+32,day_specific,Sun,post,all,18,18,Après-midi (18h),Créneau recommandé (soir).,Tableau (capture) fourni par l’utilisateur.,
+33,day_specific,Sun,post,all,19,19,Après-midi (19h),Créneau recommandé (soir).,Tableau (capture) fourni par l’utilisateur.,
+34,day_specific,Sun,post,all,21,21,Après-midi (21h),Créneau recommandé (soir).,Tableau (capture) fourni par l’utilisateur.,

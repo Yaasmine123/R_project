@@ -1,0 +1,29 @@
+library(tidyverse)
+library(janitor)
+
+# Data EXACTE comme ta capture (texte conservé tel quel)
+insta_table <- tibble(
+  day = c("Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi", "Dimanche"),
+  matin = c(
+    "7h, 11h à 14h",
+    "7h, 10h à 16h",
+    "7h à 8h, 9h à 16h",
+    "7h à 13h",
+    "7h à 8h, 11h",
+    "4h, 7h, 9h à 15h",
+    "4h à 5h du matin"
+  ),
+  apres_midi = c(
+    "16h et 20h",
+    "6h",
+    "6h",
+    "14h à 16h et 20h",
+    "14h, 16h et 20h à 21h",
+    "16h à 20h",
+    "18h, 19h et 21h"
+  )
+)
+
+# Sauvegarde CSV (utile pour ton rapport)
+dir.create("outputs", showWarnings = FALSE)
+write_csv(insta_table, "outputs/final_instagram_best_hours_table.csv")

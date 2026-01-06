@@ -1,0 +1,18 @@
+bench_hours %>%
+  filter(rule_type == "global", content_type == "post") %>%
+  select(day, window_start_hour, window_end_hour, label)
+
+reels <- bench_hours %>%
+  filter(rule_type == "content_type", content_type == "reel") %>%
+  mutate(window = paste0(window_start_hour, "–", window_end_hour, "h"))
+
+ggplot(reels, aes(x = window, y = 1)) +
+  geom_col() +
+  labs(
+    title = "Instagram — Créneaux recommandés pour Reels (benchmark)",
+    x = "Fenêtre horaire",
+    y = ""
+  ) +
+  theme_minimal(base_size = 12) +
+  theme(axis.text.y = element_blank(),
+        axis.ticks.y = element_blank())
